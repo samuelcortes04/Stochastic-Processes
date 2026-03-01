@@ -6,7 +6,7 @@ The project focuses on solving decision-making problems under uncertainty using 
 
 ---
 
-## 📌 Methods Implemented
+## Methods Implemented
 
 - Exhaustive Enumeration  
 - Linear Programming  
